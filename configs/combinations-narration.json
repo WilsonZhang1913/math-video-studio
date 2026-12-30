@@ -1,0 +1,1208 @@
+[
+  {
+    "start": 0,
+    "duration": 12,
+    "text": "The Counter. It adds one each turn. The first four terms are one, two, three, and four.",
+    "kind": "formula",
+    "formula": 0
+  },
+  {
+    "start": 12,
+    "duration": 14,
+    "text": "The Doubler. It gives twice the turn number. The first four terms are two, four, six, and eight.",
+    "kind": "formula",
+    "formula": 1
+  },
+  {
+    "start": 26,
+    "duration": 22,
+    "text": "The Jumper. It multiplies ten copies of the turn number. Its first four terms are one; one thousand twenty-four; fifty-nine thousand forty-nine; and one million, forty-eight thousand, five hundred seventy-six.",
+    "kind": "formula",
+    "formula": 2
+  },
+  {
+    "start": 48,
+    "duration": 14,
+    "text": "The Exponential Doubler. Its answer doubles each turn. The first four terms are two, four, eight, and sixteen.",
+    "kind": "formula",
+    "formula": 3
+  },
+  {
+    "start": 62,
+    "duration": 14,
+    "text": "The Tripler. Its answer triples each turn. The first four terms are three, nine, twenty-seven, and eighty-one.",
+    "kind": "formula",
+    "formula": 4
+  },
+  {
+    "start": 76,
+    "duration": 16,
+    "text": "The Warper. Its answer becomes four times larger each turn. First four terms: four, sixteen, sixty-four, and two hundred fifty-six.",
+    "kind": "formula",
+    "formula": 5
+  },
+  {
+    "start": 92,
+    "duration": 30,
+    "text": "The Tower. It stacks powers, using n copies of n. The first terms are one; four; seven trillion, six hundred twenty-five billion, five hundred ninety-seven million, four hundred eighty-four thousand, nine hundred eighty-seven; and two raised to the power of two raised to five hundred thirteen.",
+    "kind": "formula",
+    "formula": 6
+  },
+  {
+    "start": 122,
+    "duration": 22,
+    "text": "The Devourer. It uses the Ackermann rule, with deeper layers of repetition as n grows. Its first four terms are three, seven, sixty-one, then a tower of seven twos, minus three.",
+    "kind": "formula",
+    "formula": 7
+  },
+  {
+    "start": 144,
+    "duration": 24,
+    "text": "Ackermann feeds its answers back into its own rule. Think of boxes inside boxes. Increasing its inputs asks for deeper layers of repetition. That is why a few small inputs can lead to such huge answers.",
+    "kind": "ackermann"
+  },
+  {
+    "start": 168,
+    "duration": 24,
+    "text": "In computing, Ackermann helps us study computable rules and recursion. Its slow-growing inverse appears in union-find, which keeps track of connected groups. So this number monster has a surprisingly practical little cousin!",
+    "kind": "ackermann"
+  },
+  {
+    "start": 192,
+    "duration": 12,
+    "text": "Beat the target to earn a point. Same turn? The bigger answer wins. Let everyone finish. Then start again.",
+    "kind": "rules"
+  },
+  {
+    "start": 204,
+    "duration": 6,
+    "text": "A bit can be zero or one. Our first target is two.",
+    "kind": "target",
+    "layer": 0
+  },
+  {
+    "start": 210,
+    "duration": 5,
+    "text": "Turn one! Three balls pass. Warper's four is biggest.",
+    "kind": "turn",
+    "layer": 0,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 215,
+    "duration": 5,
+    "text": "Turn two. Four more balls cross together!",
+    "kind": "turn",
+    "layer": 0,
+    "turn": {
+      "coefficient": "2",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "2"
+    }
+  },
+  {
+    "start": 220,
+    "duration": 5,
+    "text": "Turn three. Counter crosses. Everybody is through!",
+    "kind": "turn",
+    "layer": 0,
+    "turn": {
+      "coefficient": "3",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "3"
+    }
+  },
+  {
+    "start": 226,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 0
+  },
+  {
+    "start": 232,
+    "duration": 6,
+    "text": "Line up five people. There are one hundred twenty possible orders.",
+    "kind": "target",
+    "layer": 1
+  },
+  {
+    "start": 238,
+    "duration": 5,
+    "text": "Turn one. All eight balls are below the target.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 243,
+    "duration": 5,
+    "text": "Turn two! Jumper shoots past and earns a point.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "2",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "2"
+    }
+  },
+  {
+    "start": 248,
+    "duration": 5,
+    "text": "Turn three. Tower flies over; the point is taken.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "3",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "3"
+    }
+  },
+  {
+    "start": 253,
+    "duration": 5,
+    "text": "Turn four. Warper and Devourer cross together.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 258,
+    "duration": 5,
+    "text": "Turn five. Tripler follows them across.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "5",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "5"
+    }
+  },
+  {
+    "start": 263,
+    "duration": 5,
+    "text": "We jump ahead. The exponential Doubler crosses.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "7",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "7"
+    }
+  },
+  {
+    "start": 268,
+    "duration": 5,
+    "text": "Another jump! Doubler passes. Only Counter remains.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "61",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "61"
+    }
+  },
+  {
+    "start": 273,
+    "duration": 5,
+    "text": "Counter finally crosses! Time for the next target.",
+    "kind": "turn",
+    "layer": 1,
+    "turn": {
+      "coefficient": "121",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "121"
+    }
+  },
+  {
+    "start": 279,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 1
+  },
+  {
+    "start": 285,
+    "duration": 6,
+    "text": "A hundred two-choice questions make two to the hundredth answer lists.",
+    "kind": "target",
+    "layer": 2
+  },
+  {
+    "start": 291,
+    "duration": 5,
+    "text": "Turn one. Everyone starts small against this bigger target.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 296,
+    "duration": 5,
+    "text": "Turn four! Two cross. Devourer's larger answer wins.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 301,
+    "duration": 5,
+    "text": "Next shown turn: Warper is over the line.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "51",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "51"
+    }
+  },
+  {
+    "start": 306,
+    "duration": 5,
+    "text": "Another jump! Tripler passes. The others keep moving.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "64",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "64"
+    }
+  },
+  {
+    "start": 311,
+    "duration": 5,
+    "text": "Now the exponential Doubler passes. Three balls still race.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "101",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "101"
+    }
+  },
+  {
+    "start": 316,
+    "duration": 5,
+    "text": "Jumper clears the line! Only two balls remain.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "1025",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1,025"
+    }
+  },
+  {
+    "start": 321,
+    "duration": 5,
+    "text": "Doubler crosses next. Counter is still on the track.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "633825300114114700748351602689",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "6.3382e29 (approx)"
+    }
+  },
+  {
+    "start": 326,
+    "duration": 5,
+    "text": "At last, Counter passes! All eight are through.",
+    "kind": "turn",
+    "layer": 2,
+    "turn": {
+      "coefficient": "1267650600228229401496703205377",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.2676e30 (approx)"
+    }
+  },
+  {
+    "start": 332,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 2
+  },
+  {
+    "start": 338,
+    "duration": 6,
+    "text": "Each bit has two choices. This target counts one hundred twenty-eight bits.",
+    "kind": "target",
+    "layer": 3
+  },
+  {
+    "start": 344,
+    "duration": 5,
+    "text": "Turn one. The balls are far from this target.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 349,
+    "duration": 5,
+    "text": "Turn four! Tower and Devourer pass. Devourer is bigger.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 354,
+    "duration": 5,
+    "text": "We skip empty turns. Now Warper crosses!",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "65",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "65"
+    }
+  },
+  {
+    "start": 359,
+    "duration": 5,
+    "text": "Tripler makes it across on this next turn.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "81",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "81"
+    }
+  },
+  {
+    "start": 364,
+    "duration": 5,
+    "text": "The exponential Doubler passes. Watch the three still racing.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "129",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "129"
+    }
+  },
+  {
+    "start": 369,
+    "duration": 5,
+    "text": "Jumper is through! Two balls are still coming.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "7132",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "7,132"
+    }
+  },
+  {
+    "start": 374,
+    "duration": 5,
+    "text": "Doubler passes. Only Counter has yet to cross.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "170141183460469231731687303715884105729",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.7014e38 (approx)"
+    }
+  },
+  {
+    "start": 379,
+    "duration": 5,
+    "text": "Counter is through! Everybody can start the next challenge.",
+    "kind": "turn",
+    "layer": 3,
+    "turn": {
+      "coefficient": "340282366920938463463374607431768211457",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "3.4028e38 (approx)"
+    }
+  },
+  {
+    "start": 385,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 3
+  },
+  {
+    "start": 391,
+    "duration": 6,
+    "text": "Pick cards in order. Fifty-two choices, then fifty-one, all the way down.",
+    "kind": "target",
+    "layer": 4
+  },
+  {
+    "start": 397,
+    "duration": 5,
+    "text": "Turn one. Everyone starts small against this bigger target.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 402,
+    "duration": 5,
+    "text": "Turn four! Two cross. Devourer's larger answer wins.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 407,
+    "duration": 5,
+    "text": "Next shown turn: Warper is over the line.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "113",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "113"
+    }
+  },
+  {
+    "start": 412,
+    "duration": 5,
+    "text": "Another jump! Tripler passes. The others keep moving.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "143",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "143"
+    }
+  },
+  {
+    "start": 417,
+    "duration": 5,
+    "text": "Now the exponential Doubler passes. Three balls still race.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "226",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "226"
+    }
+  },
+  {
+    "start": 422,
+    "duration": 5,
+    "text": "Jumper clears the line! Only two balls remain.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "6175397",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "6,175,397"
+    }
+  },
+  {
+    "start": 427,
+    "duration": 5,
+    "text": "Doubler crosses next. Counter is still on the track.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "40329087585471939285830318428201883487644752720441638912000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4.0329e67 (approx)"
+    }
+  },
+  {
+    "start": 432,
+    "duration": 5,
+    "text": "At last, Counter passes! All eight are through.",
+    "kind": "turn",
+    "layer": 4,
+    "turn": {
+      "coefficient": "80658175170943878571660636856403766975289505440883277824000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "8.0658e67 (approx)"
+    }
+  },
+  {
+    "start": 438,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 4
+  },
+  {
+    "start": 444,
+    "duration": 6,
+    "text": "This is the simplified key example: all strings of two hundred fifty-six bits.",
+    "kind": "target",
+    "layer": 5
+  },
+  {
+    "start": 450,
+    "duration": 5,
+    "text": "Turn one. The balls are far from this target.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 455,
+    "duration": 5,
+    "text": "Turn four! Tower and Devourer pass. Devourer is bigger.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 460,
+    "duration": 5,
+    "text": "We skip empty turns. Now Warper crosses!",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "129",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "129"
+    }
+  },
+  {
+    "start": 465,
+    "duration": 5,
+    "text": "Tripler makes it across on this next turn.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "162",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "162"
+    }
+  },
+  {
+    "start": 470,
+    "duration": 5,
+    "text": "The exponential Doubler passes. Watch the three still racing.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "257",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "257"
+    }
+  },
+  {
+    "start": 475,
+    "duration": 5,
+    "text": "Jumper is through! Two balls are still coming.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "50859009",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "50,859,009"
+    }
+  },
+  {
+    "start": 480,
+    "duration": 5,
+    "text": "Doubler passes. Only Counter has yet to cross.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "57896044618658097711785492504343953926634992332820282019728792003956564819969",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "5.7896e76 (approx)"
+    }
+  },
+  {
+    "start": 485,
+    "duration": 5,
+    "text": "Counter is through! Everybody can start the next challenge.",
+    "kind": "turn",
+    "layer": 5,
+    "turn": {
+      "coefficient": "115792089237316195423570985008687907853269984665640564039457584007913129639937",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.1579e77 (approx)"
+    }
+  },
+  {
+    "start": 491,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 5
+  },
+  {
+    "start": 497,
+    "duration": 6,
+    "text": "A googol is one followed by a hundred zeros. Count up to that number.",
+    "kind": "target",
+    "layer": 6
+  },
+  {
+    "start": 503,
+    "duration": 5,
+    "text": "Turn one. Everyone starts small against this bigger target.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 508,
+    "duration": 5,
+    "text": "Turn four! Two cross. Devourer's larger answer wins.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 513,
+    "duration": 5,
+    "text": "Next shown turn: Warper is over the line.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "167",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "167"
+    }
+  },
+  {
+    "start": 518,
+    "duration": 5,
+    "text": "Another jump! Tripler passes. The others keep moving.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "210",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "210"
+    }
+  },
+  {
+    "start": 523,
+    "duration": 5,
+    "text": "Now the exponential Doubler passes. Three balls still race.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "333",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "333"
+    }
+  },
+  {
+    "start": 528,
+    "duration": 5,
+    "text": "Jumper clears the line! Only two balls remain.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "10000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.0000e10 (approx)"
+    }
+  },
+  {
+    "start": 533,
+    "duration": 5,
+    "text": "Doubler crosses next. Counter is still on the track.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "5000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "5.0000e99 (approx)"
+    }
+  },
+  {
+    "start": 538,
+    "duration": 5,
+    "text": "At last, Counter passes! All eight are through.",
+    "kind": "turn",
+    "layer": 6,
+    "turn": {
+      "coefficient": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.0000e100 (approx)"
+    }
+  },
+  {
+    "start": 544,
+    "duration": 24,
+    "text": "That was a googol: one with a hundred zeros. It shows how a number can be enormous and still finite. It even inspired Google's name! Short notation helps us discuss huge counts without writing every digit.",
+    "kind": "googol"
+  },
+  {
+    "start": 568,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 6
+  },
+  {
+    "start": 574,
+    "duration": 6,
+    "text": "A seven-by-seven cube has a huge number of different legal patterns.",
+    "kind": "target",
+    "layer": 7
+  },
+  {
+    "start": 580,
+    "duration": 5,
+    "text": "Turn one. The balls are far from this target.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 585,
+    "duration": 5,
+    "text": "Turn four! Tower and Devourer pass. Devourer is bigger.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 590,
+    "duration": 5,
+    "text": "We skip empty turns. Now Warper crosses!",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "267",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "267"
+    }
+  },
+  {
+    "start": 595,
+    "duration": 5,
+    "text": "Tripler makes it across on this next turn.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "336",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "336"
+    }
+  },
+  {
+    "start": 600,
+    "duration": 5,
+    "text": "The exponential Doubler passes. Watch the three still racing.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "533",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "533"
+    }
+  },
+  {
+    "start": 605,
+    "duration": 5,
+    "text": "Jumper is through! Two balls are still coming.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "10690633991544004",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.0690e16 (approx)"
+    }
+  },
+  {
+    "start": 610,
+    "duration": 5,
+    "text": "Doubler passes. Only Counter has yet to cross.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "9750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "9.7500e159 (approx)"
+    }
+  },
+  {
+    "start": 615,
+    "duration": 5,
+    "text": "Counter is through! Everybody can start the next challenge.",
+    "kind": "turn",
+    "layer": 7,
+    "turn": {
+      "coefficient": "19500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.9500e160 (approx)"
+    }
+  },
+  {
+    "start": 621,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 7
+  },
+  {
+    "start": 627,
+    "duration": 6,
+    "text": "DNA uses four letters. This model counts strings, not viable people.",
+    "kind": "target",
+    "layer": 8
+  },
+  {
+    "start": 633,
+    "duration": 5,
+    "text": "Turn one. Everyone starts small against this bigger target.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 638,
+    "duration": 5,
+    "text": "Turn four! Two cross. Devourer's larger answer wins.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 643,
+    "duration": 5,
+    "text": "Next shown turn: Warper is over the line.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "6195395897",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "6.1953e9 (approx)"
+    }
+  },
+  {
+    "start": 648,
+    "duration": 5,
+    "text": "Another jump! Tripler passes. The others keep moving.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "7817719214",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "7.8177e9 (approx)"
+    }
+  },
+  {
+    "start": 653,
+    "duration": 5,
+    "text": "Now the exponential Doubler passes. Three balls still race.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "12390791794",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1.2390e10 (approx)"
+    }
+  },
+  {
+    "start": 658,
+    "duration": 5,
+    "text": "Jumper clears the line! Only two balls remain.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "373000000",
+      "offset": 1,
+      "display": "10^(373,000,000)+1"
+    }
+  },
+  {
+    "start": 663,
+    "duration": 5,
+    "text": "Doubler crosses next. Counter is still on the track.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "5",
+      "power_of_ten": "3729999999",
+      "offset": 1,
+      "display": "5*10^(3,729,999,999)+1"
+    }
+  },
+  {
+    "start": 668,
+    "duration": 5,
+    "text": "At last, Counter passes! All eight are through.",
+    "kind": "turn",
+    "layer": 8,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "3730000000",
+      "offset": 1,
+      "display": "10^(3,730,000,000)+1"
+    }
+  },
+  {
+    "start": 674,
+    "duration": 6,
+    "text": "Round complete! Bigger target next. Back to turn one.",
+    "kind": "transition",
+    "layer": 8
+  },
+  {
+    "start": 680,
+    "duration": 6,
+    "text": "Imagine rearranging body atoms. This is an example count with simplifying assumptions.",
+    "kind": "target",
+    "layer": 9
+  },
+  {
+    "start": 686,
+    "duration": 5,
+    "text": "Turn one. The balls are far from this target.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "1"
+    }
+  },
+  {
+    "start": 691,
+    "duration": 5,
+    "text": "Turn four! Tower and Devourer pass. Devourer is bigger.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "4",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4"
+    }
+  },
+  {
+    "start": 696,
+    "duration": 5,
+    "text": "We skip empty turns. Now Warper crosses!",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "4750357175688928157454556785",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "4.7503e27 (approx)"
+    }
+  },
+  {
+    "start": 701,
+    "duration": 5,
+    "text": "Tripler makes it across on this next turn.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "5994283364467639968288183113",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "5.9942e27 (approx)"
+    }
+  },
+  {
+    "start": 706,
+    "duration": 5,
+    "text": "The exponential Doubler passes. Watch the three still racing.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "9500714351377856314909113569",
+      "power_of_ten": "0",
+      "offset": 0,
+      "display": "9.5007e27 (approx)"
+    }
+  },
+  {
+    "start": 711,
+    "duration": 5,
+    "text": "Jumper is through! Two balls are still coming.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "286000000000000000000000000",
+      "offset": 1,
+      "display": "10^(286,000,000,000,000,000,000,000,000)+1"
+    }
+  },
+  {
+    "start": 716,
+    "duration": 5,
+    "text": "Doubler passes. Only Counter has yet to cross.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "5",
+      "power_of_ten": "2859999999999999999999999999",
+      "offset": 1,
+      "display": "5*10^(2,859,999,999,999,999,999,999,999,999)+1"
+    }
+  },
+  {
+    "start": 721,
+    "duration": 5,
+    "text": "Counter is through! Everybody can start the next challenge.",
+    "kind": "turn",
+    "layer": 9,
+    "turn": {
+      "coefficient": "1",
+      "power_of_ten": "2860000000000000000000000000",
+      "offset": 1,
+      "display": "10^(2,860,000,000,000,000,000,000,000,000)+1"
+    }
+  },
+  {
+    "start": 727,
+    "duration": 10,
+    "text": "Devourer wins eight rounds. Warper and Jumper win one each. What surprised you most?",
+    "kind": "outro"
+  },
+  {
+    "start": 737,
+    "duration": 24,
+    "text": "Graham's sequence starts with three, four up-arrows, three. Each next step uses the previous answer as its number of arrows. Graham's number is the sixty-fourth term. It came from a real mathematical problem about patterns.",
+    "kind": "graham"
+  },
+  {
+    "start": 761,
+    "duration": 24,
+    "text": "At matching small step numbers, Graham's sequence is the heavyweight here! It uses the last answer to choose its next arrow count. But Graham's number is just step sixty-four. Ackermann can eventually pass that fixed number by taking bigger inputs.",
+    "kind": "graham"
+  }
+]

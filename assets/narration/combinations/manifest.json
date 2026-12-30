@@ -1,0 +1,68 @@
+[
+  {
+    "file": "part-00.wav",
+    "duration": 12,
+    "start": 0,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-01.wav",
+    "duration": 12,
+    "start": 12,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-02.wav",
+    "duration": 12,
+    "start": 24,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-03.wav",
+    "duration": 12,
+    "start": 36,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-04.wav",
+    "duration": 12,
+    "start": 48,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-05.wav",
+    "duration": 28,
+    "start": 60,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-06.wav",
+    "duration": 28,
+    "start": 88,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-07.wav",
+    "duration": 28,
+    "start": 116,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-08.wav",
+    "duration": 28,
+    "start": 144,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-09.wav",
+    "duration": 28,
+    "start": 172,
+    "playback_rate": 0.85
+  },
+  {
+    "file": "part-10.wav",
+    "duration": 10,
+    "start": 200,
+    "playback_rate": 0.85
+  }
+]

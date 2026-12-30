@@ -1,0 +1,128 @@
+[
+  {
+    "silence": true,
+    "duration": 28,
+    "start": 0,
+    "reason": "Sound blocked this narration section"
+  },
+  {
+    "file": "part-01.wav",
+    "duration": 24,
+    "start": 28,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-02.wav",
+    "duration": 24,
+    "start": 52,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-03.wav",
+    "duration": 28,
+    "start": 76,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-04.wav",
+    "duration": 25,
+    "start": 104,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-05.wav",
+    "duration": 27,
+    "start": 129,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-06.wav",
+    "duration": 25,
+    "start": 156,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-07.wav",
+    "duration": 27,
+    "start": 181,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-08.wav",
+    "duration": 25,
+    "start": 208,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-09.wav",
+    "duration": 27,
+    "start": 233,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-10.wav",
+    "duration": 26,
+    "start": 260,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-11.wav",
+    "duration": 26,
+    "start": 286,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-12.wav",
+    "duration": 27,
+    "start": 312,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-13.wav",
+    "duration": 25,
+    "start": 339,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-14.wav",
+    "duration": 27,
+    "start": 364,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-15.wav",
+    "duration": 25,
+    "start": 391,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-16.wav",
+    "duration": 27,
+    "start": 416,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-17.wav",
+    "duration": 25,
+    "start": 443,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-18.wav",
+    "duration": 27,
+    "start": 468,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-19.wav",
+    "duration": 26,
+    "start": 495,
+    "playback_rate": 0.9
+  },
+  {
+    "file": "part-20.wav",
+    "duration": 10,
+    "start": 521,
+    "playback_rate": 0.9
+  }
+]

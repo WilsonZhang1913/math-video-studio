@@ -1,0 +1,14 @@
+{
+ "title":"8 FORMULAS RACE TO OVERFLOW",
+ "initial":2,"layers":20,"intro":4,"seconds_per_layer":1.8,"outro":4,
+ "racers":[
+  {"name":"A","color":"#f87171","operations":[["power",2],["add",10],["power",3],["multiply",2]]},
+  {"name":"B","color":"#fb923c","operations":[["add",100],["power",3],["power",2],["multiply",3]]},
+  {"name":"C","color":"#facc15","operations":[["multiply",10],["power",2],["add",10],["power",3]]},
+  {"name":"D","color":"#a3e635","operations":[["power",3],["multiply",2],["power",2],["add",100]]},
+  {"name":"E","color":"#2dd4bf","operations":[["power",2],["multiply",10],["power",3],["add",1]]},
+  {"name":"F","color":"#38bdf8","operations":[["multiply",3],["power",3],["add",100],["power",2]]},
+  {"name":"G","color":"#a78bfa","operations":[["add",10],["power",2],["multiply",10],["power",3]]},
+  {"name":"H","color":"#f472b6","operations":[["power",3],["add",10],["power",2],["multiply",10]]}
+ ]
+}

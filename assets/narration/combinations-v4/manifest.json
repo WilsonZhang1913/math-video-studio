@@ -1,0 +1,765 @@
+[
+  {
+    "file": "new-00.wav",
+    "duration": 12,
+    "start": 0,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-01.wav",
+    "duration": 14,
+    "start": 12,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-02.wav",
+    "duration": 22,
+    "start": 26,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-03.wav",
+    "duration": 14,
+    "start": 48,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-04.wav",
+    "duration": 14,
+    "start": 62,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-05.wav",
+    "duration": 16,
+    "start": 76,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-06.wav",
+    "duration": 30,
+    "start": 92,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-07.wav",
+    "duration": 22,
+    "start": 122,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-08.wav",
+    "duration": 24,
+    "start": 144,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-09.wav",
+    "duration": 24,
+    "start": 168,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-011.wav",
+    "duration": 12,
+    "start": 192,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-012.wav",
+    "duration": 6,
+    "start": 204,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-013.wav",
+    "duration": 5,
+    "start": 210,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-014.wav",
+    "duration": 5,
+    "start": 215,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-015.wav",
+    "duration": 6,
+    "start": 220,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 226,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-017.wav",
+    "duration": 6,
+    "start": 232,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-018.wav",
+    "duration": 5,
+    "start": 238,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-019.wav",
+    "duration": 5,
+    "start": 243,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-020.wav",
+    "duration": 5,
+    "start": 248,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-021.wav",
+    "duration": 5,
+    "start": 253,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-022.wav",
+    "duration": 5,
+    "start": 258,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-023.wav",
+    "duration": 5,
+    "start": 263,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-024.wav",
+    "duration": 5,
+    "start": 268,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-025.wav",
+    "duration": 6,
+    "start": 273,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 279,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-027.wav",
+    "duration": 6,
+    "start": 285,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-028.wav",
+    "duration": 5,
+    "start": 291,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-029.wav",
+    "duration": 5,
+    "start": 296,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-030.wav",
+    "duration": 5,
+    "start": 301,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-031.wav",
+    "duration": 5,
+    "start": 306,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-032.wav",
+    "duration": 5,
+    "start": 311,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-033.wav",
+    "duration": 5,
+    "start": 316,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-034.wav",
+    "duration": 5,
+    "start": 321,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-035.wav",
+    "duration": 6,
+    "start": 326,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 332,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-037.wav",
+    "duration": 6,
+    "start": 338,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-038.wav",
+    "duration": 5,
+    "start": 344,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-039.wav",
+    "duration": 5,
+    "start": 349,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-040.wav",
+    "duration": 5,
+    "start": 354,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-041.wav",
+    "duration": 5,
+    "start": 359,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-042.wav",
+    "duration": 5,
+    "start": 364,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-043.wav",
+    "duration": 5,
+    "start": 369,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-044.wav",
+    "duration": 5,
+    "start": 374,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-045.wav",
+    "duration": 6,
+    "start": 379,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 385,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-047.wav",
+    "duration": 6,
+    "start": 391,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-048.wav",
+    "duration": 5,
+    "start": 397,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-049.wav",
+    "duration": 5,
+    "start": 402,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-050.wav",
+    "duration": 5,
+    "start": 407,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-051.wav",
+    "duration": 5,
+    "start": 412,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-052.wav",
+    "duration": 5,
+    "start": 417,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-053.wav",
+    "duration": 5,
+    "start": 422,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-054.wav",
+    "duration": 5,
+    "start": 427,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-055.wav",
+    "duration": 6,
+    "start": 432,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 438,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-057.wav",
+    "duration": 6,
+    "start": 444,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-058.wav",
+    "duration": 5,
+    "start": 450,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-059.wav",
+    "duration": 5,
+    "start": 455,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-060.wav",
+    "duration": 5,
+    "start": 460,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-061.wav",
+    "duration": 5,
+    "start": 465,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-062.wav",
+    "duration": 5,
+    "start": 470,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-063.wav",
+    "duration": 5,
+    "start": 475,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-064.wav",
+    "duration": 5,
+    "start": 480,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-065.wav",
+    "duration": 6,
+    "start": 485,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 491,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-067.wav",
+    "duration": 6,
+    "start": 497,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-068.wav",
+    "duration": 5,
+    "start": 503,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-069.wav",
+    "duration": 5,
+    "start": 508,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-070.wav",
+    "duration": 5,
+    "start": 513,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-071.wav",
+    "duration": 5,
+    "start": 518,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-072.wav",
+    "duration": 5,
+    "start": 523,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-073.wav",
+    "duration": 5,
+    "start": 528,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-074.wav",
+    "duration": 5,
+    "start": 533,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-075.wav",
+    "duration": 6,
+    "start": 538,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-11.wav",
+    "duration": 24,
+    "start": 544,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 568,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-078.wav",
+    "duration": 6,
+    "start": 574,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-079.wav",
+    "duration": 5,
+    "start": 580,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-080.wav",
+    "duration": 5,
+    "start": 585,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-081.wav",
+    "duration": 5,
+    "start": 590,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-082.wav",
+    "duration": 5,
+    "start": 595,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-083.wav",
+    "duration": 5,
+    "start": 600,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-084.wav",
+    "duration": 5,
+    "start": 605,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-085.wav",
+    "duration": 5,
+    "start": 610,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-086.wav",
+    "duration": 6,
+    "start": 615,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 621,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-088.wav",
+    "duration": 6,
+    "start": 627,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-089.wav",
+    "duration": 5,
+    "start": 633,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-090.wav",
+    "duration": 5,
+    "start": 638,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-091.wav",
+    "duration": 5,
+    "start": 643,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-092.wav",
+    "duration": 5,
+    "start": 648,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-093.wav",
+    "duration": 5,
+    "start": 653,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-094.wav",
+    "duration": 5,
+    "start": 658,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-095.wav",
+    "duration": 5,
+    "start": 663,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-096.wav",
+    "duration": 6,
+    "start": 668,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-10.wav",
+    "duration": 6,
+    "start": 674,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "reuse-098.wav",
+    "duration": 6,
+    "start": 680,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-099.wav",
+    "duration": 5,
+    "start": 686,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-100.wav",
+    "duration": 5,
+    "start": 691,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-101.wav",
+    "duration": 5,
+    "start": 696,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-102.wav",
+    "duration": 5,
+    "start": 701,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-103.wav",
+    "duration": 5,
+    "start": 706,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-104.wav",
+    "duration": 5,
+    "start": 711,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-105.wav",
+    "duration": 5,
+    "start": 716,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-106.wav",
+    "duration": 6,
+    "start": 721,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "reuse-107.wav",
+    "duration": 10,
+    "start": 727,
+    "playback_rate": 1,
+    "normalize": true
+  },
+  {
+    "file": "new-12.wav",
+    "duration": 24,
+    "start": 737,
+    "playback_rate": 0.9,
+    "normalize": true
+  },
+  {
+    "file": "new-13.wav",
+    "duration": 24,
+    "start": 761,
+    "playback_rate": 0.9,
+    "normalize": true
+  }
+]

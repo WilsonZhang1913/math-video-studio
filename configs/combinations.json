@@ -1,0 +1,114 @@
+{
+  "title": "8 FORMULAS / 10 COMBINATIONS",
+  "intro_seconds": 204,
+  "outro_seconds": 10,
+  "layers": [
+    {
+      "title": "One binary digit",
+      "target": "2",
+      "kind": "integer",
+      "value": "2",
+      "explain": [
+        "A bit can be 0 or 1. That gives two choices.",
+        "The first answer bigger than 2 can win."
+      ]
+    },
+    {
+      "title": "Order five people",
+      "target": "5! = 120",
+      "kind": "integer",
+      "value": "120",
+      "explain": [
+        "Put five people in a line.",
+        "5 x 4 x 3 x 2 x 1 = 120 orders."
+      ]
+    },
+    {
+      "title": "100 two-choice questions",
+      "target": "2^100",
+      "kind": "power2",
+      "exponent": 100,
+      "explain": [
+        "Each question has two choices.",
+        "For 100 questions, multiply 2 by itself 100 times."
+      ]
+    },
+    {
+      "title": "128-bit key strings",
+      "target": "2^128",
+      "kind": "power2",
+      "exponent": 128,
+      "explain": [
+        "Each bit has two choices.",
+        "128 bits give 2^128 different strings."
+      ]
+    },
+    {
+      "title": "Shuffle a 52-card deck",
+      "target": "52!",
+      "kind": "factorial",
+      "n": 52,
+      "explain": [
+        "Pick the first card, then the next, until none remain.",
+        "52 x 51 x ... x 1 = 52! orders."
+      ]
+    },
+    {
+      "title": "256-bit key strings",
+      "target": "2^256",
+      "kind": "power2",
+      "exponent": 256,
+      "explain": [
+        "This target counts 256-bit strings.",
+        "It is a simplified count for the Bitcoin key example."
+      ]
+    },
+    {
+      "title": "Choose an integer up to a googol",
+      "target": "10^100",
+      "kind": "integer",
+      "value": "10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "explain": [
+        "A googol is 1 followed by 100 zeros.",
+        "There are that many whole numbers from 1 to a googol."
+      ]
+    },
+    {
+      "title": "7 x 7 x 7 cube positions",
+      "target": "about 1.95 x 10^160",
+      "kind": "integer",
+      "value": "19500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "explain": [
+        "A 7 x 7 cube can have many different patterns.",
+        "About 1.95 x 10^160 legal positions."
+      ]
+    },
+    {
+      "title": "DNA sequence model",
+      "target": "10^(3.73 x 10^9)",
+      "kind": "power10",
+      "exponent": "3730000000",
+      "explain": [
+        "DNA uses four letters: A, C, G, and T.",
+        "This model counts possible strings, not viable people."
+      ]
+    },
+    {
+      "title": "Body atom arrangement model",
+      "target": "10^(2.86 x 10^27)",
+      "kind": "power10",
+      "exponent": "2860000000000000000000000000",
+      "explain": [
+        "Imagine changing where the atoms go.",
+        "This is an example target; real counts need more rules."
+      ]
+    }
+  ],
+  "formula_intro_seconds": 6,
+  "rules_seconds": 12,
+  "opening_seconds": 0,
+  "target_seconds": 6,
+  "turn_seconds": 5,
+  "layer_hold_seconds": 1,
+  "transition_seconds": 6
+}

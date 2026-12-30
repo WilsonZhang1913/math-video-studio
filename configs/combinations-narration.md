@@ -1,0 +1,113 @@
+# Podium / teaching revision — narration
+
+785 seconds (13:05). The earlier blocked opening clip has been removed rather than regenerated. The new video starts immediately with the newly requested name → growth → four-terms announcements. The topic title appears on-screen.
+
+- **0.0–12.0s [formula]:** The Counter. It adds one each turn. The first four terms are one, two, three, and four.
+- **12.0–26.0s [formula]:** The Doubler. It gives twice the turn number. The first four terms are two, four, six, and eight.
+- **26.0–48.0s [formula]:** The Jumper. It multiplies ten copies of the turn number. Its first four terms are one; one thousand twenty-four; fifty-nine thousand forty-nine; and one million, forty-eight thousand, five hundred seventy-six.
+- **48.0–62.0s [formula]:** The Exponential Doubler. Its answer doubles each turn. The first four terms are two, four, eight, and sixteen.
+- **62.0–76.0s [formula]:** The Tripler. Its answer triples each turn. The first four terms are three, nine, twenty-seven, and eighty-one.
+- **76.0–92.0s [formula]:** The Warper. Its answer becomes four times larger each turn. First four terms: four, sixteen, sixty-four, and two hundred fifty-six.
+- **92.0–122.0s [formula]:** The Tower. It stacks powers, using n copies of n. The first terms are one; four; seven trillion, six hundred twenty-five billion, five hundred ninety-seven million, four hundred eighty-four thousand, nine hundred eighty-seven; and two raised to the power of two raised to five hundred thirteen.
+- **122.0–144.0s [formula]:** The Devourer. It uses the Ackermann rule, with deeper layers of repetition as n grows. Its first four terms are three, seven, sixty-one, then a tower of seven twos, minus three.
+- **144.0–168.0s [ackermann]:** Ackermann feeds its answers back into its own rule. Think of boxes inside boxes. Increasing its inputs asks for deeper layers of repetition. That is why a few small inputs can lead to such huge answers.
+- **168.0–192.0s [ackermann]:** In computing, Ackermann helps us study computable rules and recursion. Its slow-growing inverse appears in union-find, which keeps track of connected groups. So this number monster has a surprisingly practical little cousin!
+- **192.0–204.0s [rules]:** Beat the target to earn a point. Same turn? The bigger answer wins. Let everyone finish. Then start again.
+- **204.0–210.0s [target]:** A bit can be zero or one. Our first target is two.
+- **210.0–215.0s [turn]:** Turn one! Three balls pass. Warper's four is biggest.
+- **215.0–220.0s [turn]:** Turn two. Four more balls cross together!
+- **220.0–225.0s [turn]:** Turn three. Counter crosses. Everybody is through!
+- **226.0–232.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **232.0–238.0s [target]:** Line up five people. There are one hundred twenty possible orders.
+- **238.0–243.0s [turn]:** Turn one. All eight balls are below the target.
+- **243.0–248.0s [turn]:** Turn two! Jumper shoots past and earns a point.
+- **248.0–253.0s [turn]:** Turn three. Tower flies over; the point is taken.
+- **253.0–258.0s [turn]:** Turn four. Warper and Devourer cross together.
+- **258.0–263.0s [turn]:** Turn five. Tripler follows them across.
+- **263.0–268.0s [turn]:** We jump ahead. The exponential Doubler crosses.
+- **268.0–273.0s [turn]:** Another jump! Doubler passes. Only Counter remains.
+- **273.0–278.0s [turn]:** Counter finally crosses! Time for the next target.
+- **279.0–285.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **285.0–291.0s [target]:** A hundred two-choice questions make two to the hundredth answer lists.
+- **291.0–296.0s [turn]:** Turn one. Everyone starts small against this bigger target.
+- **296.0–301.0s [turn]:** Turn four! Two cross. Devourer's larger answer wins.
+- **301.0–306.0s [turn]:** Next shown turn: Warper is over the line.
+- **306.0–311.0s [turn]:** Another jump! Tripler passes. The others keep moving.
+- **311.0–316.0s [turn]:** Now the exponential Doubler passes. Three balls still race.
+- **316.0–321.0s [turn]:** Jumper clears the line! Only two balls remain.
+- **321.0–326.0s [turn]:** Doubler crosses next. Counter is still on the track.
+- **326.0–331.0s [turn]:** At last, Counter passes! All eight are through.
+- **332.0–338.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **338.0–344.0s [target]:** Each bit has two choices. This target counts one hundred twenty-eight bits.
+- **344.0–349.0s [turn]:** Turn one. The balls are far from this target.
+- **349.0–354.0s [turn]:** Turn four! Tower and Devourer pass. Devourer is bigger.
+- **354.0–359.0s [turn]:** We skip empty turns. Now Warper crosses!
+- **359.0–364.0s [turn]:** Tripler makes it across on this next turn.
+- **364.0–369.0s [turn]:** The exponential Doubler passes. Watch the three still racing.
+- **369.0–374.0s [turn]:** Jumper is through! Two balls are still coming.
+- **374.0–379.0s [turn]:** Doubler passes. Only Counter has yet to cross.
+- **379.0–384.0s [turn]:** Counter is through! Everybody can start the next challenge.
+- **385.0–391.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **391.0–397.0s [target]:** Pick cards in order. Fifty-two choices, then fifty-one, all the way down.
+- **397.0–402.0s [turn]:** Turn one. Everyone starts small against this bigger target.
+- **402.0–407.0s [turn]:** Turn four! Two cross. Devourer's larger answer wins.
+- **407.0–412.0s [turn]:** Next shown turn: Warper is over the line.
+- **412.0–417.0s [turn]:** Another jump! Tripler passes. The others keep moving.
+- **417.0–422.0s [turn]:** Now the exponential Doubler passes. Three balls still race.
+- **422.0–427.0s [turn]:** Jumper clears the line! Only two balls remain.
+- **427.0–432.0s [turn]:** Doubler crosses next. Counter is still on the track.
+- **432.0–437.0s [turn]:** At last, Counter passes! All eight are through.
+- **438.0–444.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **444.0–450.0s [target]:** This is the simplified key example: all strings of two hundred fifty-six bits.
+- **450.0–455.0s [turn]:** Turn one. The balls are far from this target.
+- **455.0–460.0s [turn]:** Turn four! Tower and Devourer pass. Devourer is bigger.
+- **460.0–465.0s [turn]:** We skip empty turns. Now Warper crosses!
+- **465.0–470.0s [turn]:** Tripler makes it across on this next turn.
+- **470.0–475.0s [turn]:** The exponential Doubler passes. Watch the three still racing.
+- **475.0–480.0s [turn]:** Jumper is through! Two balls are still coming.
+- **480.0–485.0s [turn]:** Doubler passes. Only Counter has yet to cross.
+- **485.0–490.0s [turn]:** Counter is through! Everybody can start the next challenge.
+- **491.0–497.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **497.0–503.0s [target]:** A googol is one followed by a hundred zeros. Count up to that number.
+- **503.0–508.0s [turn]:** Turn one. Everyone starts small against this bigger target.
+- **508.0–513.0s [turn]:** Turn four! Two cross. Devourer's larger answer wins.
+- **513.0–518.0s [turn]:** Next shown turn: Warper is over the line.
+- **518.0–523.0s [turn]:** Another jump! Tripler passes. The others keep moving.
+- **523.0–528.0s [turn]:** Now the exponential Doubler passes. Three balls still race.
+- **528.0–533.0s [turn]:** Jumper clears the line! Only two balls remain.
+- **533.0–538.0s [turn]:** Doubler crosses next. Counter is still on the track.
+- **538.0–543.0s [turn]:** At last, Counter passes! All eight are through.
+- **544.0–568.0s [googol]:** That was a googol: one with a hundred zeros. It shows how a number can be enormous and still finite. It even inspired Google's name! Short notation helps us discuss huge counts without writing every digit.
+- **568.0–574.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **574.0–580.0s [target]:** A seven-by-seven cube has a huge number of different legal patterns.
+- **580.0–585.0s [turn]:** Turn one. The balls are far from this target.
+- **585.0–590.0s [turn]:** Turn four! Tower and Devourer pass. Devourer is bigger.
+- **590.0–595.0s [turn]:** We skip empty turns. Now Warper crosses!
+- **595.0–600.0s [turn]:** Tripler makes it across on this next turn.
+- **600.0–605.0s [turn]:** The exponential Doubler passes. Watch the three still racing.
+- **605.0–610.0s [turn]:** Jumper is through! Two balls are still coming.
+- **610.0–615.0s [turn]:** Doubler passes. Only Counter has yet to cross.
+- **615.0–620.0s [turn]:** Counter is through! Everybody can start the next challenge.
+- **621.0–627.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **627.0–633.0s [target]:** DNA uses four letters. This model counts strings, not viable people.
+- **633.0–638.0s [turn]:** Turn one. Everyone starts small against this bigger target.
+- **638.0–643.0s [turn]:** Turn four! Two cross. Devourer's larger answer wins.
+- **643.0–648.0s [turn]:** Next shown turn: Warper is over the line.
+- **648.0–653.0s [turn]:** Another jump! Tripler passes. The others keep moving.
+- **653.0–658.0s [turn]:** Now the exponential Doubler passes. Three balls still race.
+- **658.0–663.0s [turn]:** Jumper clears the line! Only two balls remain.
+- **663.0–668.0s [turn]:** Doubler crosses next. Counter is still on the track.
+- **668.0–673.0s [turn]:** At last, Counter passes! All eight are through.
+- **674.0–680.0s [transition]:** Round complete! Bigger target next. Back to turn one.
+- **680.0–686.0s [target]:** Imagine rearranging body atoms. This is an example count with simplifying assumptions.
+- **686.0–691.0s [turn]:** Turn one. The balls are far from this target.
+- **691.0–696.0s [turn]:** Turn four! Tower and Devourer pass. Devourer is bigger.
+- **696.0–701.0s [turn]:** We skip empty turns. Now Warper crosses!
+- **701.0–706.0s [turn]:** Tripler makes it across on this next turn.
+- **706.0–711.0s [turn]:** The exponential Doubler passes. Watch the three still racing.
+- **711.0–716.0s [turn]:** Jumper is through! Two balls are still coming.
+- **716.0–721.0s [turn]:** Doubler passes. Only Counter has yet to cross.
+- **721.0–726.0s [turn]:** Counter is through! Everybody can start the next challenge.
+- **727.0–737.0s [outro]:** Devourer wins eight rounds. Warper and Jumper win one each. What surprised you most?
+- **737.0–761.0s [graham]:** Graham's sequence starts with three, four up-arrows, three. Each next step uses the previous answer as its number of arrows. Graham's number is the sixty-fourth term. It came from a real mathematical problem about patterns.
+- **761.0–785.0s [graham]:** At matching small step numbers, Graham's sequence is the heavyweight here! It uses the last answer to choose its next arrow count. But Graham's number is just step sixty-four. Ackermann can eventually pass that fixed number by taking bigger inputs.
